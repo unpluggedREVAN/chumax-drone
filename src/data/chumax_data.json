@@ -1,0 +1,173 @@
+{
+  "project": "Chumax Eco Land Project",
+  "company": "Chumax S.A. · Cédula Jurídica 3-101-050733",
+  "location": {
+    "name": "Quebradas, Pérez Zeledón, San José, Costa Rica",
+    "lat": 9.435712,
+    "lng": -83.703298,
+    "phone": "2771 8361"
+  },
+  "philosophy": "Una comunidad residencial sostenible que protege su reserva natural.",
+  "totals": {
+    "lots": 37,
+    "area_m2": 542905,
+    "area_ha": 54.29,
+    "numbered_m2": 338931,
+    "lettered_m2": 203974
+  },
+  "stats": {
+    "max": { "lot": "C", "area": 23729 },
+    "min": { "lot": "15", "area": 9067 },
+    "mean": 14673,
+    "median": 14278
+  },
+  "airport": {
+    "name": "MRSI San Isidro de El General",
+    "dist_km": 9.73,
+    "limit_km": 8,
+    "compliant": true
+  },
+  "regulator": {
+    "authority": "DGAC (RAC-RPAS)",
+    "rules": [
+      "Daytime only",
+      "Visual line of sight (VLOS)",
+      "Max 120 m AGL",
+      "30 m from people",
+      "8 km from aerodromes",
+      "ID plate affixed to drone"
+    ]
+  },
+  "drone": {
+    "model": "DJI Neo 2",
+    "weight_g": 160,
+    "sensor": "1/2\" 12 MP f/2.2",
+    "video": [
+      "4K up to 60 fps",
+      "4K/100 slow-motion",
+      "Vertical 2.7K 9:16"
+    ],
+    "gimbal": "2-axis + RockSteady",
+    "wind": "Level 5 (~38 km/h, unstable >30–35 km/h)",
+    "battery_min": 12,
+    "batteries": 3,
+    "storage_gb": 49,
+    "safety": [
+      "Omnidirectional sensors",
+      "Front LiDAR",
+      "Auto RTH"
+    ],
+    "modes": [
+      "QuickShots",
+      "MasterShots",
+      "Dolly Zoom",
+      "ActiveTrack"
+    ],
+    "limits": [
+      "No RAW / No D-Log flat profile",
+      "Limited dynamic range",
+      "Light body: sensitive to wind"
+    ]
+  },
+  "window": {
+    "sunrise": "5:22",
+    "golden_until": "6:20",
+    "calm_until": "9:00",
+    "useful_hours": 2,
+    "season": "Jun 21 2026 — rainy season, Pacific slope. Clear mornings, afternoon rain from ~14:00–16:00. Wind calm until 9:00 AM.",
+    "go_no_go": "Gusts >30 km/h or active rain → reschedule to reserve session"
+  },
+  "flight_budget": {
+    "batteries": 3,
+    "min_per_battery": 12,
+    "gross_min": 36,
+    "usable_min": 28.8,
+    "max_targets_session": 14,
+    "chosen_targets_session": "6-8",
+    "reason": "Quality over speed"
+  },
+  "zones": [
+    { "id": "Z1", "name": "Mirador Este",   "color": "#C9485B", "lots": ["5","6","7","8","13","19"], "area": 105874, "centroid": { "x": 64, "y": 46 } },
+    { "id": "Z2", "name": "Núcleo Central", "color": "#E9C46A", "lots": ["16","17","21","22","24"], "area": 61028,  "centroid": { "x": 50, "y": 54 } },
+    { "id": "Z3", "name": "Ladera Sur",     "color": "#8E7CC3", "lots": ["10","11","14","15","20"], "area": 65497,  "centroid": { "x": 47, "y": 66 } },
+    { "id": "Z4", "name": "Frente Sur",     "color": "#34A0A4", "lots": ["1","2","3","4"],          "area": 57334,  "centroid": { "x": 55, "y": 80 } },
+    { "id": "Z5", "name": "Corona Norte",   "color": "#2D6A4F", "lots": ["G","H","I","J","K","L","M","9"], "area": 112389, "centroid": { "x": 64, "y": 30 } },
+    { "id": "Z6", "name": "Acceso Oeste",   "color": "#D4A373", "lots": ["A","B","C","D","E","F"],  "area": 104405, "centroid": { "x": 26, "y": 76 } },
+    { "id": "Z7", "name": "Interiores",     "color": "#8A8F87", "lots": ["12","18","23"],           "area": 36378,  "centroid": { "x": 42, "y": 60 } }
+  ],
+  "lots": [
+    { "id": "1",  "area": 14607, "zone": "Z4" },
+    { "id": "2",  "area": 13688, "zone": "Z4" },
+    { "id": "3",  "area": 15335, "zone": "Z4" },
+    { "id": "4",  "area": 13704, "zone": "Z4" },
+    { "id": "5",  "area": 20455, "zone": "Z1" },
+    { "id": "6",  "area": 20928, "zone": "Z1" },
+    { "id": "7",  "area": 17664, "zone": "Z1" },
+    { "id": "8",  "area": 16042, "zone": "Z1" },
+    { "id": "9",  "area": 12820, "zone": "Z5" },
+    { "id": "10", "area": 16869, "zone": "Z3" },
+    { "id": "11", "area": 9717,  "zone": "Z3" },
+    { "id": "12", "area": 12169, "zone": "Z7" },
+    { "id": "13", "area": 15619, "zone": "Z1" },
+    { "id": "14", "area": 14469, "zone": "Z3" },
+    { "id": "15", "area": 9067,  "zone": "Z3" },
+    { "id": "16", "area": 14539, "zone": "Z2" },
+    { "id": "17", "area": 10911, "zone": "Z2" },
+    { "id": "18", "area": 10379, "zone": "Z7" },
+    { "id": "19", "area": 15166, "zone": "Z1" },
+    { "id": "20", "area": 15375, "zone": "Z3" },
+    { "id": "21", "area": 11490, "zone": "Z2" },
+    { "id": "22", "area": 11041, "zone": "Z2" },
+    { "id": "23", "area": 13830, "zone": "Z7" },
+    { "id": "24", "area": 13047, "zone": "Z2" },
+    { "id": "A",  "area": 19679, "zone": "Z6" },
+    { "id": "B",  "area": 20505, "zone": "Z6" },
+    { "id": "C",  "area": 23729, "zone": "Z6" },
+    { "id": "D",  "area": 10665, "zone": "Z6" },
+    { "id": "E",  "area": 14278, "zone": "Z6" },
+    { "id": "F",  "area": 15549, "zone": "Z6" },
+    { "id": "G",  "area": 11496, "zone": "Z5" },
+    { "id": "H",  "area": 16631, "zone": "Z5" },
+    { "id": "I",  "area": 14012, "zone": "Z5" },
+    { "id": "J",  "area": 12541, "zone": "Z5" },
+    { "id": "K",  "area": 13805, "zone": "Z5" },
+    { "id": "L",  "area": 17459, "zone": "Z5" },
+    { "id": "M",  "area": 13625, "zone": "Z5" }
+  ],
+  "shot_grammar": [
+    { "id": 1, "name": "Ascending Reveal",    "spec": "4K/24",        "note": "From ground detail rising to the valley. Emotional opening." },
+    { "id": 2, "name": "Orbit / Circle",      "spec": "4K/24-30",     "note": "Slow orbit around lot center or signature tree." },
+    { "id": 3, "name": "Canopy Flyover",      "spec": "4K/30",        "note": "Low and slow over the reserve and river." },
+    { "id": 4, "name": "Nadir / Top-Down",    "spec": "4K/30 · 90-100 m", "note": "Shape, boundaries and size of the lot." },
+    { "id": 5, "name": "Ridge Tracking",      "spec": "4K/24",        "note": "Parallel to Mirador Este hillside." },
+    { "id": 6, "name": "Road Follow",         "spec": "4K/30",        "note": "Communicates access and connectivity." },
+    { "id": 7, "name": "Pull-Back Reveal",    "spec": "4K/24",        "note": "From a point pulling back to frame the full property." },
+    { "id": 8, "name": "Slow Motion",         "spec": "4K/100",       "note": "Canopy or water. Premium texture in post." },
+    { "id": 9, "name": "Vertical 9:16",       "spec": "2.7K",         "note": "Social-ready version of best cinematic shots." }
+  ],
+  "lot_card": [
+    { "step": "A", "shot": "Top-Down Nadir",     "spec": "4K/30 · 90-100 m", "secs": 25 },
+    { "step": "B", "shot": "View Reveal",        "spec": "4K/24 tilt-up",    "secs": 35 },
+    { "step": "C", "shot": "Quarter Orbit",      "spec": "4K/30 Circle",     "secs": 30 },
+    { "step": "D", "shot": "Vertical of B",      "spec": "2.7K 9:16",        "secs": 20 }
+  ],
+  "sessions": [
+    { "id": "S1", "title": "Cinematic HERO",      "desc": "Reserve, river, valley panorama, internal roads. The campaign opener — shot first with the best available light.", "zones": ["__all__"], "lots": 0, "color": "#1B4332" },
+    { "id": "S2", "title": "South Front + Slope", "desc": "Lots 1–4, 10, 11, 14, 15, 20. Main access zone — start here because it's closest to the site entry point.", "zones": ["Z4","Z3"], "lots": 9, "color": "#34A0A4" },
+    { "id": "S3", "title": "Mirador Este",        "desc": "Lots 5, 6, 7, 8, 13, 19. Best valley and mountain views. The aspirational zone of the project.", "zones": ["Z1"], "lots": 6, "color": "#C9485B" },
+    { "id": "S4", "title": "Core + Interiors",    "desc": "Lots 12, 16, 17, 18, 21, 22, 23, 24. Central cluster surrounding the protection area.", "zones": ["Z2","Z7"], "lots": 8, "color": "#E9C46A" },
+    { "id": "S5", "title": "North Crown",         "desc": "Lots G, H, I, J, K, L, M, 9. Upper northern strip. The project's largest contiguous lots.", "zones": ["Z5"], "lots": 8, "color": "#2D6A4F" },
+    { "id": "S6", "title": "West Access",         "desc": "Lots A, B, C, D, E, F. Western arm — includes Lot C at 23,729 m², the largest in the project.", "zones": ["Z6"], "lots": 6, "color": "#D4A373" },
+    { "id": "R",  "title": "Weather Reserve",     "desc": "Wildcard session. If any morning is cancelled due to weather, this day replaces it with no impact on the plan.", "zones": [], "lots": 0, "color": "#8A8F87" }
+  ],
+  "morning_timeline": [
+    { "t": "06:30", "a": "Site arrival. Access registration with Chumax." },
+    { "t": "06:40", "a": "Equipment setup, IMU/compass calibration, wind check and NOTAM." },
+    { "t": "07:00", "a": "Wheels-up Battery 1 → Cinematic HERO shots (reserve, river, valley)." },
+    { "t": "07:25", "a": "Battery 2 → Zone of the day (lot inventory)." },
+    { "t": "07:50", "a": "Battery 3 → Zone close-out + vertical 9:16 versions." },
+    { "t": "08:20", "a": "Recharge in hub. Review footage with client on-site." },
+    { "t": "09:00", "a": "Wrap, QuickTransfer backup, exit checklist." }
+  ],
+  "internal_roads_legend": ["Celeste","Naranja","Verde","Rosado","Azul","Morado","Amarillo","Negro","Rojo"]
+}
